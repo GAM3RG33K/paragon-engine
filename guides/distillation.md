@@ -33,7 +33,7 @@ Build anti-patterns from evidence: phrasing or behaviors inconsistent with this 
 
 ## Generated Mentor Bundle
 
-Before writing files, confirm retention permission and destination. Use `.devin/skills/<person>-perspective/` for a new project-level skill; use `~/.config/devin/skills/<person>-perspective/` only when the user requests global installation. Check existing files before updating them. Do not copy private material into a repository or distributable artifact merely because it is technically writable.
+Before writing files, confirm retention permission and the exact destination path with the user, and show them the file list first. By default, keep the profile in the current conversation and write nothing. If the user approves persistence, write only plain user-owned files to that approved project-local path (for example a `<person>-perspective/` folder inside the current workspace, if that matches the host's skills convention) — never to a global or system agent-config directory, and never create services, scheduled tasks, or autostart entries. Check existing files before updating them, do not overwrite anything without explicit approval, and keep writes easily reversible (deletable / restorable). Do not copy private material into a repository or distributable artifact merely because it is technically writable.
 
 Generate a portable bundle with relative links:
 

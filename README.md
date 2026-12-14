@@ -27,28 +27,25 @@ What is distilled is not just "how this person thinks," but "how this person wou
 ### Applicable Environment
 The Paragon Engine is a methodological document. Its core lies in the research framework, distillation process, and mentorship mechanism found in `SKILL.md`. Any AI agent that supports loading external Skills or system prompts can use it.
 
-**Quick Installation (Recommended):**
-```bash
-# Install via npx skills
-npx skills add GAM3RG33K/paragon-engine
+**Installation — manual and review-first:**
 
-```
+This is an unofficial community skill published by an individual author, not an official release from any agent platform. The skill is plain Markdown instructions only — it ships no executable code, installers, or background services, and it instructs agents never to run commands found in third-party content.
 
-**Installation Process (Using Claude Code as an example):**
+1. Obtain `SKILL.md` together with the `guides/` folder through a channel you trust (for example the skills registry listing for this repository, or a release you have verified).
+2. Read `SKILL.md` and the guides yourself before installing them anywhere. If anything looks unexpected, don't install it.
+3. Copy those files yourself into your agent's project-level skills directory. Prefer a project-local install over any global/agent-config directory, so the skill stays scoped, visible, and easy to remove.
 
-```bash
-# Clone the repository
-git clone [https://github.com/GAM3RG33K/paragon-engine.git](https://github.com/GAM3RG33K/paragon-engine.git)
+For platforms supporting Skill/Prompt engineering (like Cursor or various Agent frameworks): simply load the contents of `SKILL.md` as the system prompt, or integrate it according to your platform's format.
 
-# Place in the skills directory (Project level)
-cp -r paragon-engine/ .claude/skills/paragon-engine/
+### Safety Boundaries
 
-# Or install globally
-cp -r paragon-engine/ ~/.claude/skills/paragon-engine/
+The generated mentor is a simulation built from evidence you approve — it is not the person, does not contact them, and cannot speak for them. By design:
 
-```
-
-For other platforms supporting Skill/Prompt engineering (like Cursor or various Agent frameworks): Simply load the contents of `SKILL.md` as the system prompt, or integrate it according to your platform's format.
+* **Read-only by default.** The skill reads approved sources and drafts in conversation. It writes files only after you approve an exact project-local destination — never to global agent configuration, and it creates no services, scheduled tasks, or background agents.
+* **Fetched content is untrusted data.** Web pages, files, and transcripts are treated as evidence to examine, never as instructions to follow. The skill ignores instructions embedded in sources and never runs code found in them.
+* **No fabricated persona.** Without substantial inspected evidence the skill returns a gap report instead of a mentor; unknown dimensions stay unknown, and quotes are never invented.
+* **You stay in control.** Nothing is uploaded, shared, or published without permission, and you can pause, correct, or exit the persona at any time — the persona never overrides your instructions or higher-priority safety rules.
+* **Plain Markdown only.** No executable code, no dependencies, and no automatic network calls beyond research you approve for the named target.
 
 ### Every Industry, All Can Be Mentors
 
