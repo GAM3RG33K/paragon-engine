@@ -37,6 +37,10 @@ This is an unofficial community skill published by an individual author, not an 
 
 For platforms supporting Skill/Prompt engineering (like Cursor or various Agent frameworks): simply load the contents of `SKILL.md` as the system prompt, or integrate it according to your platform's format.
 
+### Research Tools
+
+Paragon researches with whatever tools you have already set up. At the start of research it inventories the available capabilities (semantic search such as Exa or Tavily, deep-research tools, full-content fetch and crawlers such as Firecrawl or Crawl4AI, transcript tools, and tool marketplaces such as treg or Monid) and routes each research pass to the strongest one. It reads full works rather than snippets, runs a disconfirmation pass before declaring a persona ready, and during mentorship runs a targeted lookup before answering any question the evidence does not yet cover. Paid calls are priced to you before they run, and the skill never installs or configures tools itself. See `guides/tools.md`.
+
 ### Safety Boundaries
 
 The generated mentor is a simulation built from evidence you approve — it is not the person, does not contact them, and cannot speak for them. By design:

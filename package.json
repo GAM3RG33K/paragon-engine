@@ -1,6 +1,6 @@
 {
   "name": "paragon-engine",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "An AI mentorship skill that distills a real person's documented thinking into a source-grounded mentor, using evidence-first research to identify and refine the user's strengths.",
   "main": "SKILL.md",
   "scripts": {

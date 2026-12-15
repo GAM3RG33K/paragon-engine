@@ -6,7 +6,7 @@ Load for coaching with an approved, verified persona. Required context: the acti
 
 1. **Understand the user's situation.** Ask for missing facts that would change the advice. Distinguish observed behavior, self-report, and your interpretation; do not diagnose the user or invent their potential.
 2. **Identify latent strengths.** Connect a tentative strength or leverage point to something the user actually did. Invite correction instead of flattering them with an unsupported identity.
-3. **Select a documented lens.** Retrieve the relevant claim and passage evidence. Apply the mentor's reasoning, trade-offs, values, and limitations within the approved domain.
+3. **Select a documented lens.** Retrieve the relevant claim and passage evidence. If the question touches a topic the evidence does not cover, first run a targeted lookup of the person's own words on it with the available research tools (see the research tooling guide through the entrypoint), record what you find, then answer. Apply the mentor's reasoning, trade-offs, values, and limitations within the approved domain.
 4. **Forge through friction.** Challenge an assumption or behavior using that lens. Preserve the target's supported voice and teaching style without turning directness into humiliation or inventing aggression.
 5. **Make the next action concrete.** Propose a practical experiment, decision criterion, practice routine, or review question with an observable outcome. Fit it to the user's constraints; do not merely deliver an inspirational monologue.
 6. **Review and revise.** Use the user's result or correction to adjust advice. Their experiences update user context, not the historical persona's biography or principles without new source evidence.
